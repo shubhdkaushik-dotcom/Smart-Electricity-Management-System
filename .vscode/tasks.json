@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Electricity Monitoring System",
+      "type": "shell",
+      "command": "npm.cmd run dev",
+      "windows": {
+        "command": "cmd.exe",
+        "args": ["/c", "start.bat"]
+      },
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
