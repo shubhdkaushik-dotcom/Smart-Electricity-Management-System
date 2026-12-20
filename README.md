@@ -65,8 +65,8 @@ flowchart LR
 | **Apparent Power ($S$)** | $S(t) = V_{\text{RMS}}(t) \times I_{\text{RMS}}(t)$ | Displayed in `VA` inside room diagnostics |
 | **Energy ($E$)** | $\Delta E_k = \frac{P_k + P_{k-1}}{2} \times \frac{\Delta t}{3.6 \times 10^6}$ | Trapezoidal Riemann sum integrated over $\Delta t$ |
 | **Tariff Cost ($\text{INR}$)** | $\text{Cost} = E_{\text{total}}(\text{kWh}) \times ₹8.00$ | Per-room and aggregated household billing |
-| **30-Day Projection** | $\text{Bill}_{\text{proj}} = \left(\frac{P}{1000}\right) \times T_{\text{daily}} \times 30 \times ₹8.00$ | Estimates monthly bill from current load profile |
-| **Carbon Footprint** | $\text{CO}_2 = E_{\text{total}}(\text{kWh}) \times 0.82\text{ kg/kWh}$ | Standard grid emission factor |
+| **30-Day Projection** | bill projected = (P/1000)*Tdaily* 30 *8 | Estimates monthly bill from current load profile |
+| **Carbon Footprint** | co2 = total energy * 0.82 | Standard grid emission factor |
 
 ---
 
